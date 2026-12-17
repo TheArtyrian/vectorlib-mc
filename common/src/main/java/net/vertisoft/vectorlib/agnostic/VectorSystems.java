@@ -37,9 +37,6 @@ public class VectorSystems
     // Randomsource
     private static final RandomSource RANDOM = RandomSource.createNewThreadLocalInstance();
 
-    // Special join/leave messages
-    public final Map<UUID, VectorJoinMsg> JOIN_MSGS = new HashMap<>();
-
     // I'm so funny
     private static final List<String> GAMER_MOMENTS = List.of(
             "Frontiers is the worst mod ever made",

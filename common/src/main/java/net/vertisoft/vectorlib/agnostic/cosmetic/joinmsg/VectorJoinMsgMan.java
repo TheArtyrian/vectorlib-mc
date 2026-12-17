@@ -42,26 +42,7 @@ public class VectorJoinMsgMan
                 "multiplayer.vectorlib.player.joined_redna",
                 "multiplayer.vectorlib.player.joined_redna.renamed",
                 "multiplayer.vectorlib.player.left_redna",
-                0xE44239,
-                new VectorJoinMsg.CustomComponentSet()
-                {
-                    @Override public MutableComponent join(String id, ServerPlayer player)
-                    {
-                        LocalDate localDate = LocalDate.now();
-                        String month = localDate.getMonth().getDisplayName(TextStyle.SHORT, Locale.UK);
-                        String day = String.valueOf(localDate.getDayOfMonth());
-                        String yr = String.valueOf(localDate.getYear());
-                        return Component.translatable(id, month, day, yr, player.getDisplayName());
-                    }
-                    @Override public MutableComponent joinRenamed(String id, ServerPlayer player, String oldName)
-                    {
-                        LocalDate localDate = LocalDate.now();
-                        String month = localDate.getMonth().getDisplayName(TextStyle.SHORT, Locale.UK);
-                        String day = String.valueOf(localDate.getDayOfMonth());
-                        String yr = String.valueOf(localDate.getYear());
-                        return Component.translatable(id, month, day, yr, player.getDisplayName(), oldName);
-                    }
-                }
+                0xF19E9C
         );
 
         // Color only
